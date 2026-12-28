@@ -83,7 +83,7 @@ class DigestPublisher:
 
             if self.email:
                 self.console.print(f"{self.icons['email']} Sending {lang.upper()} email summary...", markup=False)
-                subject = f"Horizon Summary ({lang.upper()}) - {date}"
+                subject = f"每日简报 - {date}" if lang == "zh" else f"Horizon Summary ({lang.upper()}) - {date}"
                 subscribers = self.storage.load_subscribers()
                 sent = self.email.send_daily_summary(summary, subject, subscribers, language=lang)
                 digest.deliveries["Email"] = DeliveryCount(sent, len(subscribers))
