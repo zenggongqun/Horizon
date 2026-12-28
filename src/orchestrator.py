@@ -12,6 +12,7 @@ from .cli.icons import get_icons
 from .cli.summary import RunSummary
 from .models import Config, ContentItem
 from .storage.manager import StorageManager
+from .services.charts import is_chart_item, render_charts
 from .services.publisher import DigestPublisher
 from .scrapers.collector import FetchReport, SourceCollector, sub_source_label
 from .ai.client import AIClient, create_ai_client
@@ -98,7 +99,10 @@ class HorizonOrchestrator:
             if report.status == "failure":
                 raise RuntimeError(report.failure_message())
 
-            if not merged_items:
+            charts = [item for item in report.items if is_chart_item(item)]
+            if charts:
+                merged_items = [item for item in merged_items if not is_chart_item(item)]
+            if not merged_items and not charts:
                 summary.finish()
                 return
 
@@ -117,10 +121,12 @@ class HorizonOrchestrator:
                     + ", ".join(enrichment.failed_ids)
                 )
 
+            appendix = await render_charts(charts, self.ai_client) if charts else ""
             published = await self.publisher.publish(
                 selected.items,
                 total_fetched=report.total_fetched,
                 date=datetime.now(timezone.utc).date().isoformat(),
+                **({"appendix": appendix} if appendix else {}),
             )
             summary.publication(published)
         except Exception as exc:

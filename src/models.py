@@ -407,6 +407,8 @@ ExtractorConfig = Annotated[
 class RSSSourceConfig(BaseModel):
     """RSS feed source configuration."""
 
+    fetch_limit: Optional[int] = Field(default=None, gt=0)
+
     name: str
     url: HttpUrl
     enabled: bool = True
