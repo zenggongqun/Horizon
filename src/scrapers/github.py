@@ -137,7 +137,7 @@ class GitHubScraper(BaseScraper):
             ]
             items.append(
                 ContentItem(
-                    id=self._generate_id("github", "trending", f"{today}:{repo_path}"),
+                    id=self._generate_id("github", "trending", f"{today}:{period}:{repo_path}"),
                     source_type=SourceType.GITHUB,
                     title=f"{owner}/{repo}",
                     url=f"https://github.com/{repo_path}",
@@ -150,6 +150,7 @@ class GitHubScraper(BaseScraper):
                         "stars_total": stars_total,
                         "language": language,
                         "trending_period": period,
+                        "description": description,
                         "category": source.category,
                     },
                 )
