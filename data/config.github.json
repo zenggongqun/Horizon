@@ -232,6 +232,104 @@
         "profile": "world-news",
         "category": "world-news",
         "fetch_limit": 6
+      },
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "profile": "ai-news",
+        "category": "ai-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "WIRED AI",
+        "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "profile": "ai-news",
+        "category": "ai-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "Stack Overflow",
+        "url": "https://stackoverflow.blog/feed/",
+        "profile": "tech-news",
+        "category": "tech-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "JetBrains",
+        "url": "https://blog.jetbrains.com/feed/",
+        "profile": "tech-news",
+        "category": "tech-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "Netflix TechBlog",
+        "url": "https://netflixtechblog.com/feed",
+        "profile": "architecture",
+        "category": "architecture",
+        "fetch_limit": 2
+      },
+      {
+        "name": "Engineering at Meta",
+        "url": "https://engineering.fb.com/feed/",
+        "profile": "architecture",
+        "category": "architecture",
+        "fetch_limit": 2
+      },
+      {
+        "name": "AWS Architecture",
+        "url": "https://aws.amazon.com/blogs/architecture/feed/",
+        "profile": "architecture",
+        "category": "architecture",
+        "fetch_limit": 2
+      },
+      {
+        "name": "UX Collective",
+        "url": "https://uxdesign.cc/feed",
+        "profile": "product-design",
+        "category": "product-design",
+        "fetch_limit": 2
+      },
+      {
+        "name": "Product Talk",
+        "url": "https://www.producttalk.org/feed/",
+        "profile": "product-design",
+        "category": "product-design",
+        "fetch_limit": 2
+      },
+      {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
+        "profile": "finance-news",
+        "category": "finance-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "US SEC",
+        "url": "https://www.sec.gov/news/pressreleases.rss",
+        "profile": "finance-news",
+        "category": "finance-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "联合国新闻",
+        "url": "https://news.un.org/feed/subscribe/zh/news/all/rss.xml",
+        "profile": "world-news",
+        "category": "world-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "NPR World",
+        "url": "https://feeds.npr.org/1004/rss.xml",
+        "profile": "world-news",
+        "category": "world-news",
+        "fetch_limit": 2
+      },
+      {
+        "name": "DW World",
+        "url": "https://rss.dw.com/rdf/rss-en-world",
+        "profile": "world-news",
+        "category": "world-news",
+        "fetch_limit": 2
       }
     ],
     "reddit": {
