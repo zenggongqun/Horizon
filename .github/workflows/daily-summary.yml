@@ -2,8 +2,8 @@ name: Daily Horizon Summary
 
 on:
   schedule:
-    # 01:00 UTC is 09:00 in Asia/Shanghai.
-    - cron: '0 1 * * *'
+    # 00:47 UTC is 08:47 in Asia/Shanghai.
+    - cron: '47 0 * * *'
   workflow_dispatch:      # Allow manual trigger
 
 jobs:
